@@ -98,8 +98,6 @@ Atualmente atuo como freelancer, criando soluções web completas e integrando a
 🧠 Aprendizado Contínuo: Facilidade para absorver novas tecnologias e aplicá-las rapidamente em problemas reais.
 🚀 Proatividade: Propriedade sobre os projetos do planejamento inicial até o deploy.
 
-📫 Entre em Contato
-
 🎯 Status Atual
 
 🔥 Desenvolvendo a plataforma de e-commerce da minha marca de roupas
