@@ -58,15 +58,6 @@ Atualmente atuo como freelancer, criando soluções web completas e integrando a
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Marcosdilo&show_icons=true&theme=dracula&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marcosdilo&layout=compact&theme=dracula&hide_border=true&bg_color=0D1117" alt="Top Langs" />
-</div>
-
----
-
 ### 🎓 Expertise & Interesses
 
 ```text
@@ -103,3 +94,33 @@ Atualmente atuo como freelancer, criando soluções web completas e integrando a
 🌱 Expandindo conhecimentos práticos em React e Node.js
 🛠️ Pronto para aprender e me adaptar a qualquer stack que o mercado exigir
 ⚡ Fun fact: A mesma determinação que aplico na academia, aplico debuggando código
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Marcosdilo&show_icons=true&theme=dracula&hide_border=true&bg_color=0D1117" alt="Estatísticas do GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marcosdilo&layout=compact&theme=dracula&hide_border=true&bg_color=0D1117" alt="Linguagens mais usadas" />
+</div>
+
+---
+
+### 📫 Entre em Contato
+
+<div align="center">
+  
+  <a href="mailto:marcos.sousadilo@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://wa.me/5521982749158" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+  <a href="https://www.linkedin.com/in/marcos-sousa" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/lipesovsa" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+
+  <br>
+  <p><b>Disponível para:</b> Colaborações | Projetos Freelance | Novas Ideias</p>
+</div>
