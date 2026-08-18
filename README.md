@@ -92,12 +92,10 @@ Atualmente atuo como freelancer, criando soluções web completas e integrando a
 ✦ Acompanhar inovações do mercado de tecnologia
 
 🛠️ Soft Skills
+
 💬 Comunicação: Clara, objetiva e adaptável (experiência com clientes diretos em freelas).
-
 🤝 Trabalho em Equipe: Rápida adaptação e mentalidade de equipe forjada no esporte profissional.
-
 🧠 Aprendizado Contínuo: Facilidade para absorver novas tecnologias e aplicá-las rapidamente em problemas reais.
-
 🚀 Proatividade: Propriedade sobre os projetos do planejamento inicial até o deploy.
 
 📫 Entre em Contato
