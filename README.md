@@ -26,7 +26,6 @@ Atualmente atuo como freelancer, criando soluções web completas e integrando a
 *   **Stack:** JavaScript | HTML5 & CSS3 | PostgreSQL
 *   **Features:** Plataforma de vendas customizada, com foco em UX/UI e gestão autônoma de catálogo.
 *   **Status:** 🟡 Em Desenvolvimento
-*   **Site Pessoal:** [marcosdilo.github.io/trabalho-pessoal](https://marcosdilo.github.io/trabalho-pessoal/)
 
 ---
 
