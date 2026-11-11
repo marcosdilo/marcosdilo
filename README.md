@@ -9,7 +9,7 @@
 
 ### 🚀 Sobre Mim
 
-Desenvolvedor de software residente em Nova Iguaçu - RJ e estudante de **Ciência da Computação na Universidade Veiga de Almeida**. Minha trajetória conta com um diferencial forte: sou **ex-atleta profissional**, e hoje aplico a mesma disciplina dos esportes e dos treinos diários na escrita de código e na resolução de problemas lógicos. 
+Desenvolvedor de software residente em RJ e estudante de **Ciência da Computação na Universidade Veiga de Almeida**. Minha trajetória conta com um diferencial forte: sou **ex-atleta profissional**, e hoje aplico a mesma disciplina dos esportes e dos treinos diários na escrita de código e na resolução de problemas lógicos. 
 
 Atualmente atuo como freelancer, criando soluções web completas e integrando automações com Inteligência Artificial para otimizar negócios reais. Combino minha base em tecnologia com conhecimentos em design e marketing para entregar um produto que resolve o problema do cliente de ponta a ponta. Tenho uma mentalidade guiada pela adaptabilidade: busco absorver o máximo de conhecimento possível e estou sempre pronto para dominar qualquer nova tecnologia que o projeto exigir.
 
