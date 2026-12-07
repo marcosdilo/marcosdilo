@@ -122,7 +122,7 @@ Atualmente atuo como freelancer, criando soluções web completas e integrando a
 
 🎯 Status Atual
 
-🔥 Desenvolvendo a plataforma de e-commerce da minha marca de roupas
+🔥 Desenvolvendo um web app em js para uma organização de corrida
 🌱 Expandindo conhecimentos práticos em React e Node.js
 🛠️ Pronto para aprender e me adaptar a qualquer stack que o mercado exigir
 ⚡ Fun fact: A mesma determinação que aplico na academia, aplico debuggando código
